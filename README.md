@@ -13,6 +13,7 @@
 | [0053-maximum-subarray](https://github.com/unknownsohel/dsa_practice_code/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/unknownsohel/dsa_practice_code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/unknownsohel/dsa_practice_code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0119-pascals-triangle-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0523-continuous-subarray-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/0523-continuous-subarray-sum) |
 | [0704-binary-search](https://github.com/unknownsohel/dsa_practice_code/tree/master/0704-binary-search) |
@@ -105,6 +106,7 @@
 | [0053-maximum-subarray](https://github.com/unknownsohel/dsa_practice_code/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/unknownsohel/dsa_practice_code/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/unknownsohel/dsa_practice_code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/unknownsohel/dsa_practice_code/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/unknownsohel/dsa_practice_code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
