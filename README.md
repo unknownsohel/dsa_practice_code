@@ -25,6 +25,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/unknownsohel/dsa_practice_code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/unknownsohel/dsa_practice_code/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/unknownsohel/dsa_practice_code/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/unknownsohel/dsa_practice_code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/unknownsohel/dsa_practice_code/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/unknownsohel/dsa_practice_code/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -139,6 +140,7 @@
 | [0048-rotate-image](https://github.com/unknownsohel/dsa_practice_code/tree/master/0048-rotate-image) |
 | [0240-search-a-2d-matrix-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/unknownsohel/dsa_practice_code/tree/master/0867-transpose-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/unknownsohel/dsa_practice_code/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/unknownsohel/dsa_practice_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Bracket Sequences
@@ -236,6 +238,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/unknownsohel/dsa_practice_code/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/unknownsohel/dsa_practice_code/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/unknownsohel/dsa_practice_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Prefix Sum
 |  |
@@ -298,6 +301,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/unknownsohel/dsa_practice_code/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/unknownsohel/dsa_practice_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
