@@ -49,6 +49,7 @@
 | [3731-find-missing-elements](https://github.com/unknownsohel/dsa_practice_code/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/unknownsohel/dsa_practice_code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/unknownsohel/dsa_practice_code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/unknownsohel/dsa_practice_code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/unknownsohel/dsa_practice_code/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
@@ -120,6 +121,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/unknownsohel/dsa_practice_code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/unknownsohel/dsa_practice_code/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3693-climbing-stairs-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/unknownsohel/dsa_practice_code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Manacher
 |  |
 | ------- |
