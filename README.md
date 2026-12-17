@@ -51,6 +51,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/unknownsohel/dsa_practice_code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/unknownsohel/dsa_practice_code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/unknownsohel/dsa_practice_code/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/unknownsohel/dsa_practice_code/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
 |  |
@@ -260,6 +261,7 @@
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/unknownsohel/dsa_practice_code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/unknownsohel/dsa_practice_code/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/unknownsohel/dsa_practice_code/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Bit Manipulation
 |  |
 | ------- |
