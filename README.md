@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/unknownsohel/dsa_practice_code/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/unknownsohel/dsa_practice_code/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/unknownsohel/dsa_practice_code/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/unknownsohel/dsa_practice_code/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/unknownsohel/dsa_practice_code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/unknownsohel/dsa_practice_code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0119-pascals-triangle-ii) |
@@ -214,6 +215,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/unknownsohel/dsa_practice_code/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/unknownsohel/dsa_practice_code/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/unknownsohel/dsa_practice_code/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/unknownsohel/dsa_practice_code/tree/master/0070-climbing-stairs) |
 | [0523-continuous-subarray-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/0523-continuous-subarray-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
