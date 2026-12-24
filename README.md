@@ -217,6 +217,7 @@
 | [0048-rotate-image](https://github.com/unknownsohel/dsa_practice_code/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/unknownsohel/dsa_practice_code/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/unknownsohel/dsa_practice_code/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/unknownsohel/dsa_practice_code/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/0523-continuous-subarray-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/unknownsohel/dsa_practice_code/tree/master/2409-count-days-spent-together) |
@@ -345,4 +346,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/unknownsohel/dsa_practice_code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/unknownsohel/dsa_practice_code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
