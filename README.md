@@ -219,6 +219,7 @@
 | [0070-climbing-stairs](https://github.com/unknownsohel/dsa_practice_code/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/unknownsohel/dsa_practice_code/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/unknownsohel/dsa_practice_code/tree/master/2409-count-days-spent-together) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/unknownsohel/dsa_practice_code/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -252,6 +253,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/unknownsohel/dsa_practice_code/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/unknownsohel/dsa_practice_code/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/unknownsohel/dsa_practice_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -278,6 +280,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/unknownsohel/dsa_practice_code/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/unknownsohel/dsa_practice_code/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/unknownsohel/dsa_practice_code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## String Matching
@@ -316,6 +319,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/unknownsohel/dsa_practice_code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/unknownsohel/dsa_practice_code/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/unknownsohel/dsa_practice_code/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/unknownsohel/dsa_practice_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
